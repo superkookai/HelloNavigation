@@ -51,10 +51,12 @@ struct PatientScreen: View {
     }
 }
 
-struct Doctor: Hashable {
+struct Doctor: Hashable, Identifiable {
+    let id: UUID = UUID()
     let name: String
 }
 
+//MARK: - Routing
 enum DoctorRoutes: Hashable {
     case list
     case create
